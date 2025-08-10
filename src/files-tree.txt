@@ -1,0 +1,115 @@
+Folder PATH listing
+Volume serial number is F66F-149B
+C:.
+|   App.jsx
+|   App.tsx
+|   files-tree.txt
+|   index.jsx
+|   main.tsx
+|   Routes.jsx
+|   vite.config.ts
+|   
++---components
+|   |   AppIcon.tsx
+|   |   AppImage.tsx
+|   |   AuthForm.tsx
+|   |   ErrorBoundary.jsx
+|   |   Login.tsx
+|   |   main.tsx
+|   |   ScrollToTop.tsx
+|   |   TestLogin.tsx
+|   |   
+|   \---ui
+|           AuthenticationWrapper.jsx
+|           Button.jsx
+|           Checkbox.jsx
+|           DesktopSidebarNavigation.jsx
+|           Input.jsx
+|           MobileTabNavigation.jsx
+|           NavigationHeader.jsx
+|           Select.jsx
+|           
++---context
+|       UserContext.tsx
+|       UserProvider.tsx
+|       
++---lib
+|       firebase.js
+|       firebase.ts
+|       firebaseAuth.ts
+|       wallet.ts
+|       
++---pages
+|   |   Dashboard.tsx
+|   |   login.tsx
+|   |   NotFound.jsx
+|   |   
+|   +---authentication-screen
+|   |   |   index.jsx
+|   |   |   
+|   |   \---components
+|   |           AuthenticationCard.jsx
+|   |           BackgroundGraphics.jsx
+|   |           BrandHeader.jsx
+|   |           SecurityBadges.jsx
+|   |           TermsAndPrivacy.jsx
+|   |           
+|   +---daily-tasks-missions
+|   |   |   index.jsx
+|   |   |   
+|   |   \---components
+|   |           CategoryFilter.jsx
+|   |           LeaderboardSection.jsx
+|   |           ProgressHeader.jsx
+|   |           StreakCounter.jsx
+|   |           TaskCard.jsx
+|   |           TaskCompletionModal.jsx
+|   |           
+|   +---dashboard-overview
+|   |   |   index.jsx
+|   |   |   
+|   |   \---components
+|   |           ActivityFeed.jsx
+|   |           HeroSection.jsx
+|   |           LaunchCountdown.jsx
+|   |           MetricsGrid.jsx
+|   |           QuickActions.jsx
+|   |           StatsOverview.jsx
+|   |           
+|   +---referral-management-hub
+|   |   |   index.jsx
+|   |   |   
+|   |   \---components
+|   |           ReferralLinkGenerator.jsx
+|   |           ReferralMilestones.jsx
+|   |           ReferralStatsCard.jsx
+|   |           ReferralTreeVisualization.jsx
+|   |           ReferredUsersList.jsx
+|   |           
+|   +---token-portfolio-balance
+|   |   |   index.jsx
+|   |   |   
+|   |   \---components
+|   |           AddTokenModal.jsx
+|   |           PortfolioChart.jsx
+|   |           PortfolioHeroCard.jsx
+|   |           TokenHoldingCard.jsx
+|   |           TransactionHistory.jsx
+|   |           
+|   \---user-profile-settings
+|       |   index.jsx
+|       |   
+|       \---components
+|               AccountInformation.jsx
+|               ApplicationSettings.jsx
+|               PreferencesSettings.jsx
+|               ProfileHeader.jsx
+|               SecuritySettings.jsx
+|               
++---styles
+|       index.css
+|       tailwind.css
+|       
+\---utils
+        cn.js
+        
